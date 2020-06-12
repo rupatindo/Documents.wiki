@@ -1,4 +1,3 @@
-***
 > 1. [Seberapa Bahaya Nya Backdoor]() 
 > 2. [Shell Backdoor For Metasploit]()
 > 3. [Web shell For Ngrok]()
@@ -8,5 +7,4 @@
 > 7. [Backdoor For Bash]()
 > 8. [Backdoor For Python]()
 > 9. [Generate Shell Metasploit]()
-***
 

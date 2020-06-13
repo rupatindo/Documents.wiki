@@ -7,7 +7,7 @@ Tentang Web Shell Backdoor Dan Cara Menggunakan Nya Dan Berbagai Informasi Lain 
 
 ***
 ## [?] Berikut Beberapa List Pembahasan Web Shell Backdoor :
-* [Materi Cara Membuat Shell Backdoor Tanpa Recorde]()
+* [Materi Cara Membuat Shell Backdoor Tanpa Recorde](https://github.com/rupatindo/Documents/wiki/WEB-shell-Backdoor#x-materi-cara-membuat-backdoor-tanpa-recorde-)
 * [Cara Upload Shell Backdoor Ke Server Menggunakan Sqlmap]()
 * [Cara Remote IP Dan Port Shell Backdoor PHP]()
 

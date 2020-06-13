@@ -6,7 +6,12 @@ Tentang Web Shell Backdoor Dan Cara Menggunakan Nya Dan Berbagai Informasi Lain 
 **Backdoor disisipkan ke dalam kode sistem maupun sebuah program secara diam-diam sehingga pengguna tidak mengetahui ada backdoor pada sistemnya**
 
 ***
+## [?] Berikut Beberapa List Pembahasan Web Shell Backdoor :
+* [Materi Cara Membuat Shell Backdoor Tanpa Recorde]()
+* [Cara Upload Shell Backdoor Ke Server Menggunakan Sqlmap]()
+* [Cara Remote IP Dan Port Shell Backdoor PHP]()
 
+***
 ## [?] Seberapa Bahaya Nya Backdoor
 Dengan memasang backdoor pada server, seorang hacker bisa Memasukan malware ke pengunjung website. Malware yang biasa Dimasukkan adalah Ransomware atau Adware Dimana Hacker bisa Mendapat keuntungan. Kalau website Anda terkena serangan ini, website Anda akan diblock langsung oleh browser seperti Chrome dan Opera.
 * Hati-hati dengan email yang Anda terima hacker bisa saja Mengirim Virus Untuk Mendapatkan Hak Akses Leptop Anda

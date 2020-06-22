@@ -12,6 +12,20 @@ Tentang Web Shell Backdoor Dan Cara Menggunakan Nya Dan Berbagai Informasi Lain 
 * [Cara Remote IP Dan Port Shell Backdoor PHP](https://github.com/rupatindo/Documents/wiki/WEB-shell-Backdoor#-cara-remote-ip-dan-port-shell-backdoor-php)
 
 ***
+## [?] Permission Pada File/Folder
+Berikut Pembahasan Permission Pada File/Folder Command Line Di Sistem Linux/Unix
+Ada Tiga Jenis Pengguna Yang Memiliki Akses Pada File Ini Yaitu :
+
+* `owner` Adalah Pengguna yang membuat dan memiliki file / direktori.
+* `others` AdalahSemua pengguna lainnya dalam sistem yang bukan owner atau member dari sebuah grup.
+* `group` Adalah Semua pengguna yang merupakan anggota dalam grup yang sama.
+### [#] Berikut Simbol huruf yang mungkin akan sering Anda lihat : `r, w, x, d` 
+* `D` Artinya Tipe File Jenis Directori(Folder) Huruf `D` Biasa Nya berada di urutan pertama 
+Jika File Tidak Terdekteksi Sebagai Directori(Folder) Maka Diawal Urutan Akan Diwakili Oleh Simbol `-` Yang Artinya `Tidak` Atau Bukan Folder
+* Huruf `x` Adalah Permission Untuk Mengeksekusi File/Folder Dan kita sering Menggunakan Huruf ini untuk masuk ke Dalam Folder e.g `chmod +x data.txt` 
+
+
+***
 ## [?] Seberapa Bahaya Nya Backdoor
 Dengan memasang backdoor pada server, seorang hacker bisa Memasukan malware ke pengunjung website. Malware yang biasa Dimasukkan adalah Ransomware atau Adware Dimana Hacker bisa Mendapat keuntungan. Kalau website Anda terkena serangan ini, website Anda akan diblock langsung oleh browser seperti Chrome dan Opera.
 * Hati-hati dengan email yang Anda terima hacker bisa saja Mengirim Virus Untuk Mendapatkan Hak Akses Leptop Anda

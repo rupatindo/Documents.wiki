@@ -19,12 +19,22 @@ Ada Tiga Jenis Pengguna Yang Memiliki Akses Pada File Ini Yaitu :
 * `owner` Adalah Pengguna yang membuat dan memiliki file / direktori.
 * `others` AdalahSemua pengguna lainnya dalam sistem yang bukan owner atau member dari sebuah grup.
 * `group` Adalah Semua pengguna yang merupakan anggota dalam grup yang sama.
-### [#] Berikut Simbol huruf yang mungkin akan sering Anda lihat : `r, w, x, d` 
-* `D` Artinya Tipe File Jenis Directori(Folder) Huruf `D` Biasa Nya berada di urutan pertama 
-Jika File Tidak Terdekteksi Sebagai Directori(Folder) Maka Diawal Urutan Akan Diwakili Oleh Simbol `-` Yang Artinya `Tidak` Atau Bukan Folder
+***
+### [#] Berikut Simbol huruf yang mungkin akan sering Anda lihat :
+Seperti Berikut  : `r, w, x, d`
+* `D` Artinya Adalah Simbol Perizinana Untuk Tipe File Jenis Directori(Folder) Huruf `D` Biasa Nya berada di urutan pertama Jika File Tidak Terdekteksi Sebagai Directori(Folder) Maka Diawal Urutan Akan Diwakili Oleh Simbol `-` Yang Artinya `Tidak` Atau Bukan Folder
 * Huruf `x` Adalah Permission Untuk Mengeksekusi File/Folder Dan kita sering Menggunakan Huruf ini untuk masuk ke Dalam Folder e.g `chmod +x data.txt` 
-
-
+* Huruf `w` artinya Adalah Simbol Perizinan untuk menulis file folder Edit Dan Hapus.
+* huruf `r` artinya adalah Simbol Perizinan Untuk read
+***
+### [#] Beberapa Mode Penting Yang Akan Berguna Untuk Permision : 
+1. Mode: `0xC000` Ini mengidentifikasi mode file: `Socket`
+2. Mode: `0xA000` Ini mengidentifikasi mode file: `Symbolic Link`
+3. Mode: `0x8000` Ini mengidentifikasi mode file: `Regular`
+4. Mode: `0x6000` Ini mengidentifikasi mode file: `Block special`
+5. Mode: `0x8000` Ini mengidentifikasi mode file: `Directory`
+6. Mode: `0x2000` Ini mengidentifikasi mode file: `Character special`
+7. Mode: `0x1000` Ini mengidentifikasi mode file: `FIFO pipe`
 ***
 ## [?] Seberapa Bahaya Nya Backdoor
 Dengan memasang backdoor pada server, seorang hacker bisa Memasukan malware ke pengunjung website. Malware yang biasa Dimasukkan adalah Ransomware atau Adware Dimana Hacker bisa Mendapat keuntungan. Kalau website Anda terkena serangan ini, website Anda akan diblock langsung oleh browser seperti Chrome dan Opera.

@@ -36,6 +36,21 @@ Seperti Berikut  : `r, w, x, d`
 6. Mode: `0x2000` Ini mengidentifikasi mode file: `Character special`
 7. Mode: `0x1000` Ini mengidentifikasi mode file: `FIFO pipe`
 ***
+### [?] Berikut ini adalah list yang paling sering digunakan untuk file:
+* `-rw——-` `600` Maksud Nya Adalah Pemilik bisa membaca dan menulis.
+* `-rw-r–r–` `644` Ini Adalah Pemilik bisa membaca dan menulis, group dan orang lain bisa membaca.
+* `-rw-rw-rw-` `666` Adalah Pemilik, kelompok dan others bisa membaca dan menulis.
+* `-rwx——` `700` Pemilik bisa membaca, menulis dan mengeksekusi, group dan yang lainnya tidak bisa melakukan apapun dengan file tersebut.
+* `-rwx–x–x` `711` Pemilik bisa membaca, menulis dan mengeksekusi, kelompok dan orang lain bisa mengeksekusi.
+* `-rwxr-xr-x` `755` Pemilik bisa membaca, menulis dan mengeksekusi, kelompok dan orang lain bisa membaca dan mengeksekusi.
+* `-rwxrwxrwx` `777` Pemilik, kelompok dan orang lain bisa membaca, menulis dan melaksanakan.
+
+[?] **Permission yang umum digunakan untuk direktori :**
+
+* `drwx——` `700` Hanya pemilik yang bisa membaca dan menulis di direktori ini.
+* `drwxr-xr-x` `755` Pemilik, kelompok dan lain-lain bisa membaca direktori, tapi pemiliknya hanya bisa mengubah isinya.
+
+***
 ## [?] Seberapa Bahaya Nya Backdoor
 Dengan memasang backdoor pada server, seorang hacker bisa Memasukan malware ke pengunjung website. Malware yang biasa Dimasukkan adalah Ransomware atau Adware Dimana Hacker bisa Mendapat keuntungan. Kalau website Anda terkena serangan ini, website Anda akan diblock langsung oleh browser seperti Chrome dan Opera.
 * Hati-hati dengan email yang Anda terima hacker bisa saja Mengirim Virus Untuk Mendapatkan Hak Akses Leptop Anda
